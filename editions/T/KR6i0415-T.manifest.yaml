@@ -19,7 +19,7 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6i0415_000-T.yaml, hash: 'sha256:c22d8e4cc136e91d5ac44d1a5685c8db00f477380919bc261dd61bda330cf19b'}
+  - {seq: 0, filename: KR6i0415_000-T.yaml, hash: 'sha256:242651d0dea87e4ee7af9941c1d377ff2d207f209535cceea34314089a2d6d88'}
   - {seq: 1, filename: KR6i0415_001-T.yaml, hash: 'sha256:86ee1ae3e08b800426887c737aad9645696e36fc9bd681e73d50ef8249563ea9'}
   - {seq: 2, filename: KR6i0415_002-T.yaml, hash: 'sha256:8ea6e53d0fc034018aff84a783a9a66f7fbc4b9be2c97ba0642f5a7eee8452ca'}
   - {seq: 3, filename: KR6i0415_003-T.yaml, hash: 'sha256:410e6ff1e93ac2813532b3a746d4d1ef9ed0eee536fa66ba67da6a99ebc249ba'}
@@ -91,7 +91,7 @@ assets:
   - {seq: 69, filename: KR6i0415_069-T.yaml, hash: 'sha256:0f27a262cc53cddf61a6003a200b1ec5a432412f2567b195d29693ce9e042c21'}
   - {seq: 70, filename: KR6i0415_070-T.yaml, hash: 'sha256:6f8b67326e4eb6a6fc84842d989d8cb32da711352d8f9a61c4de93900817deb9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0415_000-T.markers.yaml, hash: 'sha256:df3855eba4a74a1b1d3f152c0a8677c01376245701b0ec5f525c46c979e47f70'}
+  - {seq: 0, role: markers, filename: assets/KR6i0415_000-T.markers.yaml, hash: 'sha256:f4db05c28ecbe9249663db9b2339d38ca5ec23221ba9519113956e3668fa5aa3'}
   - {seq: 1, role: markers, filename: assets/KR6i0415_001-T.markers.yaml, hash: 'sha256:e071293910cd4007630f28c309865ecefdec1dc8ef73a16e1f950d2fca6b6e7f'}
   - {seq: 2, role: markers, filename: assets/KR6i0415_002-T.markers.yaml, hash: 'sha256:716808f44c59ebce03adb27aceb951963613a4cf937f7d2d842c1971785ce366'}
   - {seq: 3, role: markers, filename: assets/KR6i0415_003-T.markers.yaml, hash: 'sha256:73c2b1c1f2043dd252207e01eb35c12090cf9e531e586c7cbb3a29c437451f99'}
@@ -167,7 +167,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6i0415_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 敘
@@ -1063,4 +1063,4 @@ table_of_contents:
   label: 正法念處經卷第七十
   type: juan
   level: 1
-hash: sha256:ebb2739b267a751f3072fd109bebc26bf3987676175e5abe08d2e5d6d1466ef5
+hash: sha256:e5d0618d0874bce1589b48800cd98ab6dc7f39bea83b4fa96c0ff2be601d2bac
